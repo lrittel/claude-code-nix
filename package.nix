@@ -11,7 +11,7 @@
 }:
 
 let
-  version = "2.1.354";
+  version = "2.1.356";
 
   platformMap = {
     "aarch64-darwin" = "darwin-arm64";
@@ -24,10 +24,10 @@ let
     (throw "Claude Code is not supported on ${stdenv.hostPlatform.system}. Supported: aarch64-darwin, x86_64-darwin, x86_64-linux, aarch64-linux");
 
   nativeHashes = {
-    "darwin-arm64" = "063ni26vsig5vcvrnyg5l1i4dk392x8l9yg5157jh87w4g2k14i4";
-    "darwin-x64" = "0yglml0bsp8jw74pcaqhcabd8lhl1r8dg4i35ifbjfqyfsr206b7";
-    "linux-x64" = "1rfpdsb0cw4bd3f93akgpifkpx4qnda54p1gb7cm1drrgqr4zplh";
-    "linux-arm64" = "1vs6fp126nlyv7czh6gil4pzzr0w3xv1g5xn5531rpaixhwkq6am";
+    "darwin-arm64" = "0z9g4qg26g5p5rsfqpn9pp5fjj5wvjmkzn3wgh8p8ap98gzkcdbf";
+    "darwin-x64" = "19kk91agf2c5ri2q915vjcgb7cxk989hqr6wshlq58wb4pnwr8ky";
+    "linux-x64" = "1g38zygk3k2qdi11iihshmz6z2zsqvzzvvx1qrf624vh3isk0s2m";
+    "linux-arm64" = "1cj2d2shhiaigrrjs53nq27h765q5jjw6cfxi518bpxq7gidxyrf";
   };
 
   # Primary host is the Anthropic-branded CDN so users can verify the source;
